@@ -1,0 +1,105 @@
+{
+  "grammarTitle": "Compliment Generator",
+  "grammarDesc": "A grammar that generates compliments.",
+  "start": [
+    "You are a <adj> <name>.",
+    "May you always <blessing>.",
+    "You are so <adj1> that even a <noun> would want to <good_verb> with you.",
+    "With the <positive_force> of <metaphor>, may you always <blessing>."
+  ],
+  "adj": [
+    "<adj1>",
+    "<adj2>",
+    "<adj3>, <adj>"
+  ],
+  "adj3": [
+    "creative",
+    "enthusiastic",
+    "diligent",
+    "vibrant",
+    "energetic",
+    "optimistic",
+    "sincere",
+    "honest",
+    "trustworthy",
+    "reliable",
+    "loyal",
+    "supportive"
+  ],
+  "adj1": [
+    "brilliant",
+    "radiant",
+    "amazing",
+    "talented",
+    "kind",
+    "generous",
+    "intelligent",
+    "hardworking",
+    "inspiring",
+    "beautiful",
+    "wonderful",
+    "lovable"
+  ],
+  "adj2": [
+    "skillful",
+    "charming",
+    "elegant",
+    "graceful",
+    "respectful",
+    "courteous",
+    "friendly",
+    "pleasant",
+    "cheerful",
+    "thoughtful",
+    "caring",
+    "passionate"
+  ],
+  "name": [
+    "friend",
+    "champion",
+    "hero",
+    "star",
+    "wizard",
+    "genius"
+  ],
+  "blessing": [
+    "find happiness",
+    "be surrounded by love",
+    "achieve your dreams",
+    "enjoy great success",
+    "live in peace",
+    "be filled with joy"
+  ],
+  "good_verb": [
+    "collaborate",
+    "connect",
+    "share",
+    "celebrate",
+    "enjoy",
+    "cherish"
+  ],
+  "positive_force": [
+    "light",
+    "energy",
+    "spirit",
+    "vibe",
+    "aura",
+    "presence"
+  ],
+  "metaphor": [
+    "a shining star",
+    "a blooming flower",
+    "a soaring eagle",
+    "a gentle breeze",
+    "a peaceful sunrise",
+    "a sparkling diamond"
+  ],
+  "noun": [
+    "puppy",
+    "kitten",
+    "butterfly",
+    "rose",
+    "dolphin",
+    "rainbow"
+  ]
+}
